@@ -1,0 +1,21 @@
+{
+  "name": "@bermooda/plugin-resend",
+  "version": "0.1.0",
+  "description": "Send transactional email through Resend. Only one email provider plugin can be active at a time.",
+  "bermooda": {
+    "title": "Resend",
+    "slug": "resend",
+    "engine": ">=0.1.0",
+    "settings": [
+      {
+        "key": "apiKey",
+        "label": "API Key",
+        "type": "password"
+      }
+    ]
+  },
+  "license": "MIT",
+  "files": [
+    "**/*"
+  ]
+}
