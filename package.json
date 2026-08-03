@@ -28,7 +28,16 @@
   },
   "homepage": "https://github.com/bermooda/plugin-resend",
   "bugs": "https://github.com/bermooda/plugin-resend/issues",
+  "scripts": {
+    "lint": "oxlint . && oxfmt --check .",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check ."
+  },
   "dependencies": {
     "resend": "^6.17.2"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.58.0",
+    "oxlint": "^1.73.0"
   }
 }
