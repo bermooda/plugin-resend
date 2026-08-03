@@ -63,6 +63,13 @@ sees**. Titles must also be Conventional Commits (`feat: …`, `fix: …`, etc.)
   release-please owns that (release PR titled like
   `chore(main): release 1.2.3`).
 
+### npm dependencies
+
+- Put plugin-only runtime packages in `dependencies` (installed into
+  `app/plugins/<slug>/node_modules` by the bermooda CLI / `extensions:install`).
+- Put shared shop libraries in `peerDependencies` when needed so they resolve
+  from the shop root.
+
 ### npm trusted publishing
 
 Configure this GitHub repo as a trusted publisher on npm for `@bermooda/plugin-resend`

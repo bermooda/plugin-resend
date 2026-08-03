@@ -27,5 +27,8 @@
     "url": "git+https://github.com/bermooda/plugin-resend.git"
   },
   "homepage": "https://github.com/bermooda/plugin-resend",
-  "bugs": "https://github.com/bermooda/plugin-resend/issues"
+  "bugs": "https://github.com/bermooda/plugin-resend/issues",
+  "dependencies": {
+    "resend": "^6.17.2"
+  }
 }
